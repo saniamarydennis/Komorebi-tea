@@ -1,0 +1,6 @@
+{
+  "name": "Komorebi Tea",
+  "description": "A cozy 2D Matcha Maker HTML5 game built with Phaser 3. Craft iced and hot matcha drinks, whisk to velvety microfoam, meet 12 original kawaii regulars, discover secret recipes, and decorate your sunlit tea bar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

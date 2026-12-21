@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Komorebi Tea — Cozy Matcha Maker</title>
+    <meta name="description" content="A cozy 2D Matcha Maker HTML5 game built with Phaser 3. Craft iced and hot matcha lattes, whisk velvety microfoam, meet 12 original kawaii regulars, discover secret recipes, and customize your sunlit tea bar." />
+    <meta property="og:title" content="Komorebi Tea — Cozy Matcha Maker" />
+    <meta property="og:description" content="Whisk ceremonial matcha, customize your cozy cafe, discover secret menu recipes, and serve 12 adorable regulars." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="game-wrapper">
+      <div id="game-container" aria-label="Komorebi Tea game canvas"></div>
+    </div>
+    <div id="mobile-root" class="hidden" aria-label="Komorebi Tea mobile edition"></div>
+
+    <!-- Secret recipe discovery toast -->
+    <div id="secret-banner" role="status" aria-live="polite">
+      <div class="banner-kicker">Secret Recipe Discovered!</div>
+      <div class="banner-name" id="secret-banner-title"></div>
+      <div id="secret-banner-sub" style="font-size: 13px; color: #5f4e43; margin-top: 2px;"></div>
+    </div>
+
+    <!-- Reusable pastel modal overlay (Pause, End-of-Day, Shop/Decor, Recipe Journal, Characters) -->
+    <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div id="modal-card" class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="modal-title" class="modal-title"></h2>
+            <div id="modal-subtitle" class="modal-subtitle"></div>
+          </div>
+          <button id="modal-close-btn" class="btn btn-sm" type="button">Close</button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+        <div id="modal-footer" class="modal-footer"></div>
+      </div>
+    </div>
+
+    <!-- Self-hosted Phaser 3 (zero external runtime dependency, works offline on itch.io & GitHub Pages) -->
+    <script src="./assets/vendor/phaser.min.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

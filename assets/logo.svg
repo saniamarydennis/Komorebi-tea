@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" width="520" height="180" role="img" aria-label="Komorebi Tea logo">
+  <defs>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9BC491"/>
+      <stop offset="100%" stop-color="#5B8858"/>
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F2E4D2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2E3E31" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Soft cream badge backing -->
+  <rect x="14" y="14" width="492" height="152" rx="46" fill="#FFF9F0" stroke="#D9C5AD" stroke-width="4" filter="url(#softShadow)"/>
+  <rect x="24" y="24" width="472" height="132" rx="38" fill="none" stroke="#9BC491" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Cute matcha bowl emblem on the left -->
+  <g transform="translate(88, 92)">
+    <!-- Rising steam wisps -->
+    <path d="M-16,-36 C-20,-48 -10,-54 -14,-64" fill="none" stroke="#D8C2AA" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M2,-38 C-2,-50 8,-56 4,-66" fill="none" stroke="#EAB3BF" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M18,-34 C14,-45 24,-51 20,-60" fill="none" stroke="#D8C2AA" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Twin leaves peeking behind bowl -->
+    <path d="M24,-10 C42,-28 56,-14 38,0 C32,5 24,0 24,-10 Z" fill="url(#leafGrad)" stroke="#3D593E" stroke-width="2.5"/>
+    <path d="M-24,-12 C-42,-30 -54,-14 -36,0 C-30,5 -24,0 -24,-12 Z" fill="#A9CFA0" stroke="#3D593E" stroke-width="2.5"/>
+    <!-- Chawan bowl -->
+    <path d="M-36,-10 C-36,24 -22,34 0,34 C22,34 36,24 36,-10 Z" fill="url(#cupGrad)" stroke="#3D593E" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="-15" y="32" width="30" height="8" rx="4" fill="#E3CEB4" stroke="#3D593E" stroke-width="3"/>
+    <!-- Matcha surface -->
+    <ellipse cx="0" cy="-10" rx="33" ry="10" fill="#7FB076" stroke="#3D593E" stroke-width="3"/>
+    <ellipse cx="-6" cy="-11" rx="14" ry="4" fill="#B5DBA9" opacity="0.7"/>
+    <!-- Happy kawaii face on bowl -->
+    <circle cx="-11" cy="10" r="3" fill="#3D593E"/>
+    <circle cx="11" cy="10" r="3" fill="#3D593E"/>
+    <path d="M-4,15 Q0,20 4,15" fill="none" stroke="#3D593E" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="-18" cy="14" rx="4.5" ry="2.8" fill="#F2B6C1" opacity="0.8"/>
+    <ellipse cx="18" cy="14" rx="4.5" ry="2.8" fill="#F2B6C1" opacity="0.8"/>
+  </g>
+
+  <!-- Sakura blossom accents -->
+  <g transform="translate(454, 48)">
+    <circle cx="0" cy="-8" r="5" fill="#F4BCC8"/>
+    <circle cx="7" cy="-2" r="5" fill="#F4BCC8"/>
+    <circle cx="5" cy="6" r="5" fill="#F4BCC8"/>
+    <circle cx="-5" cy="6" r="5" fill="#F4BCC8"/>
+    <circle cx="-7" cy="-2" r="5" fill="#F4BCC8"/>
+    <circle cx="0" cy="0" r="3.2" fill="#F6D58D"/>
+  </g>
+  <g transform="translate(432, 134) scale(0.72)">
+    <circle cx="0" cy="-8" r="5" fill="#F4BCC8"/>
+    <circle cx="7" cy="-2" r="5" fill="#F4BCC8"/>
+    <circle cx="5" cy="6" r="5" fill="#F4BCC8"/>
+    <circle cx="-5" cy="6" r="5" fill="#F4BCC8"/>
+    <circle cx="-7" cy="-2" r="5" fill="#F4BCC8"/>
+    <circle cx="0" cy="0" r="3.2" fill="#F6D58D"/>
+  </g>
+
+  <!-- Original wordmark -->
+  <text x="152" y="90" font-family="Fredoka, Nunito, ui-rounded, sans-serif" font-size="46" font-weight="700" fill="#2E4A36" letter-spacing="0.5">Komorebi Tea</text>
+  <text x="156" y="122" font-family="Nunito, ui-rounded, sans-serif" font-size="18" font-weight="700" fill="#7D6252" letter-spacing="2.8">MATCHA &amp; CAFE BAR</text>
+  <rect x="156" y="132" width="128" height="4" rx="2" fill="#F2B6C1"/>
+</svg>
