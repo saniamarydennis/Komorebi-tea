@@ -1544,6 +1544,7 @@ export class GameScene extends Phaser.Scene {
   }
 
   refreshHud() {
+    if (!this.dayText || !this.coinsText || !this.servedText || !this.timerFill || !this.timerText) return;
     const rent = getDailyRent(this.app.saveData.day);
     this.dayText.setText(`Day ${this.app.saveData.day} · Rent ${rent}`);
     this.coinsText.setText(`${this.app.saveData.coins} coins`);
@@ -1595,7 +1596,7 @@ export class GameScene extends Phaser.Scene {
         }
       }
     }
-    if (!this.dayTimer || this.isEndingDay || this.dayTimer.paused) return;
+    if (!this.dayTimer || !this.dayText || this.isEndingDay || this.dayTimer.paused) return;
     const dt = Math.min(0.1, delta / 1000);
     const { warningTick, justClosed } = this.dayTimer.update(dt);
     if (warningTick) sound.playWarningTick();
