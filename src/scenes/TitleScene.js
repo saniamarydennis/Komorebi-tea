@@ -443,6 +443,17 @@ export class TitleScene extends Phaser.Scene {
       sound.playClick();
       this.app.switchViewMode('mobile');
     }, 0xd9c2a8);
+    this.makeButton(W - 110, 42, 162, 38, 'Mobile View', 0xfff9f0, '#2E3E31', () => {
+      sound.unlock();
+      sound.playClick();
+      this.app.switchViewMode('mobile');
+    }, 0xd9c2a8);
+
+    this.makeButton(120, 42, 198, 38, 'Buy Me a Coffee', 0xebb04e, '#2E3E31', () => {
+      sound.unlock();
+      sound.playClick();
+      window.open('https://buymeacoffee.com/sancodev', '_blank', 'noopener,noreferrer');
+    }, 0xc47f20);
 
     // Listen for decor updates from shop so the title backdrop refreshes live!
     this.events.on('refresh-decor', () => {
