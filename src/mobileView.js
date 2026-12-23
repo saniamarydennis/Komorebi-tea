@@ -212,6 +212,7 @@ export class MobileGameUI {
             <button id="m-chars-btn" class="m-btn" type="button">12 Regulars</button>
             <button id="m-new-btn" class="m-btn m-btn-blush" type="button">New Game</button>
           </div>
+          <a class="m-btn m-btn-honey" href="https://buymeacoffee.com/sancodev" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:flex; align-items:center; justify-content:center;">Buy Me a Coffee</a>
           <button id="m-switch-desktop" class="m-mode-link" type="button">Switch to Desktop View (16:9 Canvas)</button>
         </div>
       </div>
